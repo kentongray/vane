@@ -126,9 +126,17 @@ Touch ID or your password to save or use, and stay locked in the new Space.
 **Themes.** Right-click a Space to edit its colours, gradient, grain, and light/dark
 appearance.
 
-**Interface style.** **Settings → Appearance → Interface style** offers **Default** and
-**Streamlined**. Streamlined tightens the sidebar and command bar. It takes effect the
-next time Vane opens.
+**Interface style.** **Settings → Appearance → Interface style** offers **Default**,
+**Streamlined**, and **Mac**. Streamlined tightens the sidebar and command bar. Mac gives
+the chrome a look closer to Safari's. The sidebar's buttons and selected
+tab sit on Liquid Glass, the address field and favourites on a quieter pale fill, with **+**
+beside the sidebar toggle (or beside the address field in a narrow sidebar). The Spaces sit in a glass dock at the bottom with the
+current one in a lighter bubble; the Library opens with ⇧⌘L or the Archive menu, and its
+button appears in the dock only while something downloads. Rows are roomier, folders use
+Finder's folder, the command bar and the sidebar's menus use the system's material and
+colours with your accent marking the selected row, and with the page frame hidden a
+hairline separates the page from the sidebar. The style takes effect the next time Vane
+opens.
 
 **Page frame.** Turn on **Settings → Appearance → Hide page frame** to
 remove the coloured margin around pages in the main window. With the sidebar hidden,
@@ -144,16 +152,17 @@ Shortcuts are covered in [shortcut settings](BROWSING.md#shortcuts-and-keyboard-
 ## Settings
 
 Press <kbd>⌘,</kbd>. Click any card's header to expand it. **General** holds everyday
-choices, **Updates**, and **Previews**; **Appearance** holds interface style, page frame, and
-app icons; **Advanced** groups Interface, Performance,
-Windows and Tabs, Media, Developer, and Backup and Restore.
+choices, **Previews**, Windows and Tabs, Media and Notifications, and **Updates**; **Max** holds
+the AI features and asking from the address bar; **Appearance** holds interface style, page
+frame, the sidebar, the command bar, **UI Animations**, and app icons; **Advanced** groups
+Performance, Developer, Backup and Restore, and Reset.
 
 Passwords, privacy, website data, search engines, and extensions open in a browser tab
 instead; see [Settings pages in a tab](BROWSING.md#settings-pages-in-a-tab).
 
 ## Animation and Battery Saver
 
-**Settings → Advanced → UI Animations** sets the speed of each interface animation. Search
+**Settings → Appearance → UI Animations** sets the speed of each interface animation. Search
 by name, reset one row, or **Reset All**. System Reduce Motion always wins.
 
 **Settings → Advanced → Performance → Battery Saver** can be **Off**, **Automatic** (below
